@@ -1,5 +1,7 @@
 # Kanban Board
 
+**Live Demo:** [https://kanban-board-phi-sage.vercel.app](https://kanban-board-phi-sage.vercel.app)
+
 A responsive, production-ready Kanban board built with React, TypeScript, and Tailwind CSS. Features drag-and-drop task management, real-time search, priority labels, and persistent storage.
 
 ## Features
